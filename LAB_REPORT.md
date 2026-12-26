@@ -109,3 +109,27 @@ The experiment also highlighted limitations of
 character-level RNNs, including repetition,
 spelling errors and difficulty learning long-range
 dependencies.
+
+## 15. Actual Generated Text Evidence
+
+### Temperature 0.2
+
+```text
+[illustration]     alice’s adventures in wonderland  by lewis carroll  the millennium fulcrum editio the the the the the the the soull the the the the the the the the the the the the sout the the the sout the sout the the the the the the tous the the the the the the
+```
+
+### Temperature 0.8
+
+```text
+[illustration]     alice’s adventures in wonderland  by lewis carroll  the millennium fulcrum edition at  an enit the tot and youring con thove  thove it betee sued tnme tout ousenr jar opar as ang tf the yops, a.d the fous wos meno ba the she mou ined ad . whele waws ae ao ho the, wlolasg” konte to
+```
+
+### Comparative Analysis
+
+At temperature 0.2, the model produced more repetitive text with familiar character patterns.
+
+At temperature 0.8, the model produced more diverse character combinations, but spelling errors and incoherent sequences increased.
+
+These observations demonstrate the effect of temperature on randomness and text generation quality.
+
+Both outputs contained 300 characters, consisting of the original 100-character seed and 200 newly generated characters.
